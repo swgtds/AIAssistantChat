@@ -10,16 +10,21 @@
     "test": "jest"
   },
   "dependencies": {
+    "@cometchat/calls-sdk-react-native": "^4.4.0",
     "@cometchat/chat-sdk-react-native": "^4.0.19",
     "@cometchat/chat-uikit-react-native": "^5.2.8",
+    "@react-native-async-storage/async-storage": "^2.2.0",
+    "@react-native-clipboard/clipboard": "^1.16.3",
     "@react-native/new-app-screen": "0.83.1",
     "@react-navigation/native": "^7.1.28",
     "@react-navigation/native-stack": "^7.10.1",
     "react": "19.2.0",
     "react-native": "0.83.1",
     "react-native-gesture-handler": "^2.30.0",
+    "react-native-localize": "^3.6.1",
     "react-native-safe-area-context": "^5.5.2",
-    "react-native-screens": "^4.20.0"
+    "react-native-screens": "^4.20.0",
+    "react-native-svg": "^15.15.1"
   },
   "devDependencies": {
     "@babel/core": "^7.25.2",

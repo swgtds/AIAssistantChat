@@ -4,7 +4,7 @@
 import React, { useState, useEffect } from 'react';
 import { View, Text, TouchableOpacity, StyleSheet, ActivityIndicator, Alert } from 'react-native';
 import { CometChat } from '@cometchat/chat-sdk-react-native';
-import { CometChatUIKit } from '@cometchat/chat-uikit-react-native';
+import { CometChatUIKit, UIKitSettings } from '@cometchat/chat-uikit-react-native';
 import { aiAssistantConfig, isAIAgent } from '../config/AIAssistantConfig';
 import { COMETCHAT_CONSTANTS, TEST_USER } from '../config/CometChatConfig';
 
@@ -36,11 +36,12 @@ const MainChatScreen: React.FC<MainChatScreenProps> = ({ navigation }) => {
       setIsLoading(true);
       setError(null);
 
-      // Initialize UIKit
-      const uikitSettings = {
+      // Initialize UIKit with proper settings
+      const uikitSettings: UIKitSettings = {
         appId: COMETCHAT_CONSTANTS.APP_ID,
         authKey: COMETCHAT_CONSTANTS.AUTH_KEY,
         region: COMETCHAT_CONSTANTS.REGION,
+        subscriptionType: CometChat.AppSettings.SUBSCRIPTION_TYPE_ALL_USERS as UIKitSettings['subscriptionType'],
       };
 
       await CometChatUIKit.init(uikitSettings);
